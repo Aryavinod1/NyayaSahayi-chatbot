@@ -302,10 +302,3 @@ def ask(req: QueryRequest):
         "sources": sources
     }
 
-
-# ==========================================
-# 10. ENTRY POINT (RENDER)
-# ==========================================
-if __name__ == "__main__":
-    import uvicorn
-    uvicorn.run("app:app", host="0.0.0.0", port=10000)
